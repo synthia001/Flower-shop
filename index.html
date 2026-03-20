@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SYNTHIA FLOWERS PROJECT</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body></body>
+  <header class="topbar">
+    <div class="topbarInner">
+      <div class="brand">
+        <div class="logo">S</div>
+        <div>
+          SYNTHIA FLOWERS PROJECT
+          <small>Flowers Bouquets</small>
+        </div>
+      </div>
+
+      <div class="search" title="Search products">
+        <span style="color:#fc0931;">Search</span>
+        <input id="q" placeholder="Search for roses, tulips, bouquets..." />
+      </div>
+
+      <div class="navLinks">
+        <a href="index.html">Home</a>
+        <a href="index.html#shop">Shop</a>
+        <a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <div class="card">
+      <div class="card">
+        <div>
+          <h1>Send flowers, make someone happy.</h1>
+          <p>welcome to Synthia flowers cart.</p>
+          <div class="ctaRow">
+            <a class="btn primary" href="#shop">Shop now</a>
+            <a class="btn" href="product.html?id=raisa-red-roses">Open sample product</a>
+          </div>
+        </div>
+        <div class="pill">Fast • Simple • easier to shop</div>
+      </div>
+
+      <div class="minicard">
+        <h3>this pages contains images of flowers</h3>
+        <p>
+        <b><img src="img2flower.jpeg" alt="" class="flower jpg jpeg"></b>
+  
+        </p>
+      </div>
+    </div>
+
+    <div class="sectionTitle" id="shop">
+      <h2>Shop</h2>
+      <div class="muted" id="countText">0 items</div>
+    </div>
+
+    <div class="grid" id="productGrid"></div>
+
+    <div class="footer">
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;">
+        <div>© Synthia Flowers </div>
+        <div class="muted">Synthia@gmail.com</div>
+      </div>
+    </div>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+

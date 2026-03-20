@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SYNTHIA DEMO FLOWERS PROJECT - Product</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbarInner">
+      <div class="brand">
+        <div class="logo">S</div>
+        <div>
+          SYNTHIA FLOWERS PROJECT
+          <small>Product</small>
+        </div>
+      </div>
+
+      <div class="search">
+        <span style="color:#64748b;">Search</span>
+        <input placeholder="Search on home page..." disabled />
+      </div>
+
+      <div class="navLinks">
+        <a href="index.html">Home</a>
+        <a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="productRoot">
+    <div class="crumbs">
+      <a href="index.html">Home</a>
+      <span>›</span>
+      <span>Product</span>
+    </div>
+
+    <div class="product">
+      <div class="gallery">
+        <div class="mainImage">
+          <img id="mainImg" alt="Product image" src="" />
+        </div>
+        <div class="thumbs" id="thumbs"></div>
+      </div>
+
+      <div class="productInfo">
+        <h1 id="pTitle">Product</h1>
+        <div class="rating" id="pRating"></div>
+        <div class="bigPrice" id="pPrice"></div>
+        <div class="muted" style="font-size:13px;">Tax included</div>
+
+        <div class="controls">
+          <div>
+            <div class="muted" style="font-size:13px;margin-bottom:6px;">Select Bouquet Size</div>
+            <select id="pSize"></select>
+          </div>
+
+          <div>
+            <div class="muted" style="font-size:13px;margin-bottom:6px;">Quantity</div>
+            <div class="qty">
+              <button id="qtyMinus" type="button">-</button>
+              <input id="pQty" type="number" value="1" min="1" />
+              <button id="qtyPlus" type="button">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:10px;margin-top:14px;align-items:center;flex-wrap:wrap;">
+          <button class="btn primary" id="addBtn" type="button">Add To Cart</button>
+          <a class="btn" href="cart.html">View Cart</a>
+          <span class="muted" id="addedMsg" style="font-size:13px;"></span>
+        </div>
+
+        <div class="miniCard" style="margin-top:14px;">
+          <h3 style="margin:0 0 8px;">Details</h3>
+          <p id="pDesc" style="margin:0;color:#64748b;line-height:1.6;"></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;">
+        <div>© Synthia Demo Flowers Project</div>
+        <div class="muted">Product page</div>
+      </div>
+    </div>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SYNTHIA FLOWERS PROJECT - Cart</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbarInner">
+      <div class="brand">
+        <div class="logo">S</div>
+        <div>
+          SYNTHIA FLOWERS PROJECT
+          <small>Cart</small>
+        </div>
+      </div>
+
+      <div class="search">
+        <span style="color:#64748b;">Search</span>
+        <input placeholder="Search on home page..." disabled />
+      </div>
+
+      <div class="navLinks">
+        <a href="index.html">Home</a>
+        <a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="cartRoot">
+    <div class="crumbs">
+      <a href="index.html">Home</a>
+      <span>›</span>
+      <span>Cart</span>
+    </div>
+
+    <div class="miniCard">
+      <h3>Your cart</h3>
+      <p class="muted" id="emptyCart" style="display:none;">Cart is empty. Go back to <a href="index.html">shop</a>.</p>
+
+      <div class="tableWrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th>Qty</th>
+              <th>Unit</th>
+              <th>Total</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="cartTbody"></tbody>
+        </table>
+      </div>
+
+      <div style="display:flex;justify-content:space-between;gap:12px;align-items:center;margin-top:12px;flex-wrap:wrap;">
+        <a class="btn" href="index.html">Continue shopping</a>
+        <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+          <button class="btn primary" id="mpesaPayBtn" type="button">Pay with M‑Pesa</button>
+          <div style="font-weight:900;font-size:18px;">Grand total: <span id="cartTotal">KSh0.00</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;">
+        <div>© Synthia Flowers Project</div>
+        <div class="muted">Cart is stored in your browser</div>
+      </div>
+    </div>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+
